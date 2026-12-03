@@ -25,7 +25,7 @@ Jalankan dari root proyek:
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-dev.txt
 if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 ```
 
@@ -99,6 +99,8 @@ Input yang masih dalam batas tipe bisnis tetapi di luar rentang historis tetap d
 ## Deploy ke Vercel
 
 Vercel mendeteksi aplikasi FastAPI pada `app/main.py`; hubungkan repository ini sebagai proyek Vercel dengan root directory di folder proyek.
+
+`requirements.txt` hanya berisi dependency runtime. Dependency training, server lokal, dan tes berada di `requirements-dev.txt`; Vercel juga mengecualikan dataset serta file development dari bundle.
 
 Di **Project Settings → Environment Variables**, tambahkan:
 

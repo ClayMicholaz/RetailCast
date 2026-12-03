@@ -82,7 +82,7 @@ def _model_candidates() -> dict[str, tuple[Any, dict[str, list[Any]] | None]]:
         from xgboost import XGBRegressor
         from lightgbm import LGBMRegressor
     except ImportError as exc:
-        raise RuntimeError("Paket xgboost dan lightgbm wajib terpasang. Jalankan: pip install -r requirements.txt") from exc
+        raise RuntimeError("Paket xgboost dan lightgbm wajib terpasang. Jalankan: pip install -r requirements-dev.txt") from exc
 
     return {
         "Linear Regression": (LinearRegression(), None),
