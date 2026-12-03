@@ -20,6 +20,8 @@ from sklearn.model_selection import RandomizedSearchCV, TimeSeriesSplit
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
+from ml.runtime_export import export_runtime_model
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "Walmart_Sales.csv"
 ARTIFACT_DIR = ROOT / "ml" / "artifacts"
@@ -293,6 +295,7 @@ def train() -> dict[str, Any]:
     ]
     bundle = {"pipeline": selected_pipeline, "model_name": selected_name, "model_version": metrics["model_version"]}
     joblib.dump(bundle, ARTIFACT_DIR / "sales_model.joblib")
+    export_runtime_model(bundle, ARTIFACT_DIR / "runtime_model.json")
     _write_json(ARTIFACT_DIR / "model_metrics.json", metrics)
     _write_json(ARTIFACT_DIR / "feature_importance.json", _importance(selected_pipeline))
     _write_json(ARTIFACT_DIR / "eval_plot_data.json", eval_data)

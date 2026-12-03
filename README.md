@@ -79,7 +79,7 @@ pytest
 - Ambang level permintaan per toko dihitung dari train saja. Estimasi rentang disajikan sebagai prediksi ± RMSE test; ini rentang sederhana, bukan interval statistik terkalibrasi.
 - MAPE menggunakan nilai aktual absolut sebagai pembagi. Fitur prediksi tidak memasukkan promosi, stok, harga item, atau lag penjualan.
 
-Hasil training disimpan di `ml/artifacts/`: pipeline `.joblib`, metrik kandidat, kepentingan fitur, nilai aktual/prediksi test, dan ringkasan data. Home serta form membaca jumlah, periode, statistik, dan skor dari artefak tersebut.
+Hasil training disimpan di `ml/artifacts/`: pipeline `.joblib`, scorer inference portabel `runtime_model.json`, metrik kandidat, kepentingan fitur, nilai aktual/prediksi test, dan ringkasan data. Home serta form membaca jumlah, periode, statistik, dan skor dari artefak tersebut.
 
 ## Endpoint utama
 
@@ -100,7 +100,7 @@ Input yang masih dalam batas tipe bisnis tetapi di luar rentang historis tetap d
 
 Vercel mendeteksi aplikasi FastAPI pada `app/main.py`; hubungkan repository ini sebagai proyek Vercel dengan root directory di folder proyek.
 
-`requirements.txt` hanya berisi dependency runtime. Dependency training, server lokal, dan tes berada di `requirements-dev.txt`; Vercel juga mengecualikan dataset serta file development dari bundle.
+`requirements.txt` hanya berisi dependency runtime. Inference memakai scorer LightGBM yang diekspor ke JSON dan Python murni, jadi Function tidak memerlukan library sistem `libgomp.so.1`. Dependency training, server lokal, dan tes berada di `requirements-dev.txt`; Vercel mengecualikan dataset serta file development dari bundle.
 
 Di **Project Settings → Environment Variables**, tambahkan:
 

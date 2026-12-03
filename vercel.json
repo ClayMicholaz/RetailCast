@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
     "app/main.py": {
-      "excludeFiles": "{data/**,tests/**,scripts/**,database/**,ml/train.py,.pytest_cache/**,.venv/**,venv/**}"
+      "excludeFiles": "{data/**,tests/**,scripts/**,database/**,ml/train.py,ml/runtime_export.py,ml/artifacts/sales_model.joblib,.pytest_cache/**,.venv/**,venv/**}"
     }
   }
 }

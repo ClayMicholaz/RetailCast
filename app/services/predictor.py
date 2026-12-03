@@ -4,11 +4,9 @@ from __future__ import annotations
 
 import json
 from datetime import date
+import math
 from pathlib import Path
 from typing import Any
-
-import joblib
-import pandas as pd
 
 from app.config import ROOT_DIR
 
@@ -19,30 +17,63 @@ class PredictorService:
     def __init__(self, artifact_dir: Path | None = None) -> None:
         self.artifact_dir = artifact_dir or ROOT_DIR / "ml" / "artifacts"
         try:
-            bundle = joblib.load(self.artifact_dir / "sales_model.joblib")
-            self.pipeline = bundle["pipeline"]
-            self.model_name = bundle["model_name"]
-            self.model_version = bundle["model_version"]
+            self.runtime_model = json.loads((self.artifact_dir / "runtime_model.json").read_text(encoding="utf-8"))
+            self.model_name = self.runtime_model["model_name"]
+            self.model_version = self.runtime_model["model_version"]
             self.metrics = json.loads((self.artifact_dir / "model_metrics.json").read_text(encoding="utf-8"))
             self.summary = json.loads((self.artifact_dir / "dataset_summary.json").read_text(encoding="utf-8"))
             self.importance = json.loads((self.artifact_dir / "feature_importance.json").read_text(encoding="utf-8"))
             self.eval_data = json.loads((self.artifact_dir / "eval_plot_data.json").read_text(encoding="utf-8"))
         except FileNotFoundError as exc:
-            raise RuntimeError("Artefak model belum tersedia. Jalankan `python -m ml.train` terlebih dahulu.") from exc
+            raise RuntimeError("Artefak inference belum tersedia. Jalankan `python -m ml.train` terlebih dahulu.") from exc
         self.rmse = float(self.metrics["selected_metrics"]["rmse"])
+
+    @staticmethod
+    def _tree_score(node: dict[str, Any], features: list[float]) -> float:
+        while "leaf_value" not in node:
+            value = features[node["split_feature"]]
+            if math.isnan(value):
+                go_left = node["default_left"]
+            elif node["decision_type"] == "<=":
+                go_left = value <= float(node["threshold"])
+            elif node["decision_type"] == "<":
+                go_left = value < float(node["threshold"])
+            else:
+                raise ValueError(f"Operator split LightGBM tidak didukung: {node['decision_type']}")
+            node = node["left_child"] if go_left else node["right_child"]
+        return float(node["leaf_value"])
+
+    def _model_features(self, values: dict[str, Any], target_date: date) -> list[float]:
+        store = str(values["store_id"])
+        categories = self.runtime_model["store_categories"]
+        features = [float(store == category) for category in categories]
+        numeric_values = [
+            int(bool(values["holiday_flag"])), values["temperature"], values["fuel_price"],
+            values["cpi"], values["unemployment"], target_date.year, target_date.month,
+            target_date.isocalendar().week,
+        ]
+        medians = self.runtime_model["imputer_statistics"]
+        means = self.runtime_model["scaler_mean"]
+        scales = self.runtime_model["scaler_scale"]
+        for index, value in enumerate(numeric_values):
+            number = float(value) if value is not None else math.nan
+            if math.isnan(number):
+                number = medians[index]
+            features.append((number - means[index]) / scales[index])
+        return features
+
+    def _predict_model(self, features: list[float]) -> float:
+        trees = self.runtime_model["trees"]
+        prediction = sum(self._tree_score(tree, features) for tree in trees)
+        if self.runtime_model["average_output"] and trees:
+            prediction /= len(trees)
+        return prediction
 
     def predict(self, values: dict[str, Any]) -> dict[str, Any]:
         target_date = values["week_date"]
         if isinstance(target_date, str):
             target_date = date.fromisoformat(target_date)
-        input_frame = pd.DataFrame([{
-            "Store": str(values["store_id"]), "Holiday_Flag": int(values["holiday_flag"]),
-            "Temperature": values["temperature"], "Fuel_Price": values["fuel_price"],
-            "CPI": values["cpi"], "Unemployment": values["unemployment"],
-            "Year": target_date.year, "Month": target_date.month,
-            "WeekOfYear": target_date.isocalendar().week,
-        }])
-        predicted = float(self.pipeline.predict(input_frame)[0])
+        predicted = self._predict_model(self._model_features(values, target_date))
 
         store_reference = self.summary["stores"].get(str(values["store_id"]))
         if store_reference is None:
