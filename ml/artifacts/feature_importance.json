@@ -1,0 +1,38 @@
+[
+  {
+    "feature": "Store",
+    "importance": 0.6535714285714286
+  },
+  {
+    "feature": "WeekOfYear",
+    "importance": 0.14
+  },
+  {
+    "feature": "Temperature",
+    "importance": 0.04642857142857143
+  },
+  {
+    "feature": "Unemployment",
+    "importance": 0.04428571428571428
+  },
+  {
+    "feature": "CPI",
+    "importance": 0.039285714285714285
+  },
+  {
+    "feature": "Month",
+    "importance": 0.039285714285714285
+  },
+  {
+    "feature": "Holiday_Flag",
+    "importance": 0.022857142857142857
+  },
+  {
+    "feature": "Fuel_Price",
+    "importance": 0.009285714285714286
+  },
+  {
+    "feature": "Year",
+    "importance": 0.005
+  }
+]

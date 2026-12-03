@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b13">
+  <meta name="description" content="RetailCast membantu tim retail membaca pola penjualan dan menguji skenario permintaan mingguan.">
+  <title>{{ title }} · RetailCast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="{{ url_for('static', path='/css/site.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', path='/css/layout-fixes.css') }}">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script type="module" src="{{ url_for('static', path='/js/site.js') }}"></script>
+  {% block head %}{% endblock %}
+</head>
+<body class="site-shell" data-page="{{ request.url.path }}">
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Navigasi utama">
+      <a href="/" class="brand" aria-label="RetailCast beranda"><span class="brand-mark"><i></i><i></i><i></i></span><span>retail<span class="brand-light">cast</span></span><span class="brand-dot">.</span></a>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link {% if request.url.path == '/' %}is-active{% endif %}" href="/">Overview</a>
+        <a class="nav-link {% if request.url.path == '/predict' %}is-active{% endif %}" href="/predict">Prediksi</a>
+        <a class="nav-link {% if request.url.path == '/history' %}is-active{% endif %}" href="/history">Riwayat</a>
+        <a class="nav-link {% if request.url.path == '/contact' %}is-active{% endif %}" href="/contact">Tim</a>
+        <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+      </div>
+      <a href="/predict" class="nav-cta">Mulai prediksi <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span></button>
+    </nav>
+  </header>
+  <main id="main-content">{% block content %}{% endblock %}</main>
+  <footer class="site-footer">
+    <div class="footer-inner"><a href="/" class="brand"><span class="brand-mark"><i></i><i></i><i></i></span><span>retail<span class="brand-light">cast</span></span><span class="brand-dot">.</span></a><p>Forecasting yang membuat keputusan terasa lebih dekat.</p><span class="footer-meta">Data historis · Walmart · USD</span></div>
+  </footer>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="{{ url_for('static', path='/js/app.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

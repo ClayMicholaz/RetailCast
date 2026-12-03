@@ -1,0 +1,87 @@
+{
+  "trained_at": "2026-12-03T09:04:32.121168+00:00",
+  "model_version": "20261203090432",
+  "selected_model": "LightGBM",
+  "selection_reason": "RMSE test terendah; R2 menjadi pemecah seri.",
+  "metrics": {
+    "Linear Regression": {
+      "mae": 91111.57058503352,
+      "rmse": 122594.48389459267,
+      "r2": 0.9472117553083638,
+      "mape": 10.611146777889061,
+      "best_params": {}
+    },
+    "Random Forest": {
+      "mae": 77855.11393777767,
+      "rmse": 115577.02966913112,
+      "r2": 0.9530821157360925,
+      "mape": 8.139019799833726,
+      "best_params": {
+        "n_estimators": 100,
+        "min_samples_leaf": 1,
+        "max_features": 0.7,
+        "max_depth": null
+      }
+    },
+    "XGBoost": {
+      "mae": 111841.50340900382,
+      "rmse": 136878.19720060745,
+      "r2": 0.934194239136393,
+      "mape": 14.115631421365196,
+      "best_params": {
+        "subsample": 1.0,
+        "n_estimators": 260,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "colsample_bytree": 1.0
+      }
+    },
+    "LightGBM": {
+      "mae": 71700.49756932791,
+      "rmse": 98282.16362400554,
+      "r2": 0.9660730530959959,
+      "mape": 8.552954440685495,
+      "best_params": {
+        "subsample": 0.8,
+        "num_leaves": 15,
+        "n_estimators": 100,
+        "max_depth": -1,
+        "learning_rate": 0.08,
+        "colsample_bytree": 0.8
+      }
+    }
+  },
+  "selected_metrics": {
+    "mae": 71700.49756932791,
+    "rmse": 98282.16362400554,
+    "r2": 0.9660730530959959,
+    "mape": 8.552954440685495,
+    "best_params": {
+      "subsample": 0.8,
+      "num_leaves": 15,
+      "n_estimators": 100,
+      "max_depth": -1,
+      "learning_rate": 0.08,
+      "colsample_bytree": 0.8
+    }
+  },
+  "train_size": 5130,
+  "test_size": 1305,
+  "train_date_range": [
+    "2010-02-05",
+    "2012-04-06"
+  ],
+  "test_date_range": [
+    "2012-04-13",
+    "2012-10-26"
+  ],
+  "best_hyperparameters": {
+    "subsample": 0.8,
+    "num_leaves": 15,
+    "n_estimators": 100,
+    "max_depth": -1,
+    "learning_rate": 0.08,
+    "colsample_bytree": 0.8
+  },
+  "sklearn_version": "1.9.0"
+}

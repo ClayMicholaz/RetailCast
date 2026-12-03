@@ -1,0 +1,1309 @@
+{
+  "row_count": 6435,
+  "column_count": 8,
+  "store_count": 45,
+  "date_range": [
+    "2010-02-05",
+    "2012-10-26"
+  ],
+  "missing_values_before_cleaning": {
+    "Store": 0,
+    "Date": 0,
+    "Weekly_Sales": 0,
+    "Holiday_Flag": 0,
+    "Temperature": 0,
+    "Fuel_Price": 0,
+    "CPI": 0,
+    "Unemployment": 0
+  },
+  "invalid_dates": 0,
+  "duplicate_rows": 0,
+  "duplicate_store_weeks": 0,
+  "cleaned_rows": 6435,
+  "dropped_rows": 0,
+  "outliers_iqr": {
+    "Store": {
+      "count": 0,
+      "lower_fence": -21.0,
+      "upper_fence": 67.0
+    },
+    "Weekly_Sales": {
+      "count": 34,
+      "lower_fence": -746862.7275,
+      "upper_fence": 2720371.4924999997
+    },
+    "Holiday_Flag": {
+      "count": 450,
+      "lower_fence": 0.0,
+      "upper_fence": 0.0
+    },
+    "Temperature": {
+      "count": 3,
+      "lower_fence": 6.240000000000002,
+      "upper_fence": 116.16
+    },
+    "Fuel_Price": {
+      "count": 0,
+      "lower_fence": 1.7299999999999998,
+      "upper_fence": 4.938
+    },
+    "CPI": {
+      "count": 0,
+      "lower_fence": 10.222559825000019,
+      "upper_fence": 334.255733625
+    },
+    "Unemployment": {
+      "count": 481,
+      "lower_fence": 4.2945,
+      "upper_fence": 11.218499999999999
+    }
+  },
+  "column_statistics": {
+    "Store": {
+      "min": 1.0,
+      "max": 45.0,
+      "mean": 23.0,
+      "std": 12.988182381175474
+    },
+    "Date": {
+      "min": "2010-02-05 00:00:00",
+      "max": "2012-10-26 00:00:00",
+      "mean": null,
+      "std": null
+    },
+    "Weekly_Sales": {
+      "min": 209986.25,
+      "max": 3818686.45,
+      "mean": 1046964.8775617715,
+      "std": 564366.6220536975
+    },
+    "Holiday_Flag": {
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.06993006993006994,
+      "std": 0.2550489443698279
+    },
+    "Temperature": {
+      "min": -2.06,
+      "max": 100.14,
+      "mean": 60.66378243978244,
+      "std": 18.44493287581158
+    },
+    "Fuel_Price": {
+      "min": 2.472,
+      "max": 4.468,
+      "mean": 3.358606837606837,
+      "std": 0.4590197071928525
+    },
+    "CPI": {
+      "min": 126.064,
+      "max": 227.2328068,
+      "mean": 171.5783938487801,
+      "std": 39.35671229566418
+    },
+    "Unemployment": {
+      "min": 3.879,
+      "max": 14.313,
+      "mean": 7.999151048951048,
+      "std": 1.8758847818627977
+    }
+  },
+  "holiday_week_count": 10,
+  "holiday_weeks": [
+    "2010-02-12",
+    "2010-09-10",
+    "2010-11-26",
+    "2010-12-31",
+    "2011-02-11",
+    "2011-09-09",
+    "2011-11-25",
+    "2011-12-30",
+    "2012-02-10",
+    "2012-09-07"
+  ],
+  "weekly_trend": [
+    {
+      "date": "2010-02-05",
+      "mean_sales": 1105572.0111111111
+    },
+    {
+      "date": "2010-02-12",
+      "mean_sales": 1074148.3917777778
+    },
+    {
+      "date": "2010-02-19",
+      "mean_sales": 1072822.084
+    },
+    {
+      "date": "2010-02-26",
+      "mean_sales": 977079.3584444445
+    },
+    {
+      "date": "2010-03-05",
+      "mean_sales": 1041588.2288888888
+    },
+    {
+      "date": "2010-03-12",
+      "mean_sales": 1020564.3668888889
+    },
+    {
+      "date": "2010-03-19",
+      "mean_sales": 999754.992
+    },
+    {
+      "date": "2010-03-26",
+      "mean_sales": 980754.69
+    },
+    {
+      "date": "2010-04-02",
+      "mean_sales": 1120529.5835555554
+    },
+    {
+      "date": "2010-04-09",
+      "mean_sales": 1052562.0097777778
+    },
+    {
+      "date": "2010-04-16",
+      "mean_sales": 1004081.4906666667
+    },
+    {
+      "date": "2010-04-23",
+      "mean_sales": 994098.9457777778
+    },
+    {
+      "date": "2010-04-30",
+      "mean_sales": 971225.0380000001
+    },
+    {
+      "date": "2010-05-07",
+      "mean_sales": 1077849.8560000001
+    },
+    {
+      "date": "2010-05-14",
+      "mean_sales": 1007335.1155555557
+    },
+    {
+      "date": "2010-05-21",
+      "mean_sales": 1002669.0680000001
+    },
+    {
+      "date": "2010-05-28",
+      "mean_sales": 1061277.8346666668
+    },
+    {
+      "date": "2010-06-04",
+      "mean_sales": 1115300.958222222
+    },
+    {
+      "date": "2010-06-11",
+      "mean_sales": 1062812.1493333334
+    },
+    {
+      "date": "2010-06-18",
+      "mean_sales": 1058267.694
+    },
+    {
+      "date": "2010-06-25",
+      "mean_sales": 1035756.362
+    },
+    {
+      "date": "2010-07-02",
+      "mean_sales": 1087055.211111111
+    },
+    {
+      "date": "2010-07-09",
+      "mean_sales": 1064433.986
+    },
+    {
+      "date": "2010-07-16",
+      "mean_sales": 1027642.2128888889
+    },
+    {
+      "date": "2010-07-23",
+      "mean_sales": 997529.9802222222
+    },
+    {
+      "date": "2010-07-30",
+      "mean_sales": 991785.8537777779
+    },
+    {
+      "date": "2010-08-06",
+      "mean_sales": 1071222.2026666666
+    },
+    {
+      "date": "2010-08-13",
+      "mean_sales": 1032542.6313333334
+    },
+    {
+      "date": "2010-08-20",
+      "mean_sales": 1045798.9537777778
+    },
+    {
+      "date": "2010-08-27",
+      "mean_sales": 1020216.4542222222
+    },
+    {
+      "date": "2010-09-03",
+      "mean_sales": 1048761.2802222222
+    },
+    {
+      "date": "2010-09-10",
+      "mean_sales": 1014097.7297777777
+    },
+    {
+      "date": "2010-09-17",
+      "mean_sales": 957349.478
+    },
+    {
+      "date": "2010-09-24",
+      "mean_sales": 919078.0979999999
+    },
+    {
+      "date": "2010-10-01",
+      "mean_sales": 938663.9082222221
+    },
+    {
+      "date": "2010-10-08",
+      "mean_sales": 1002288.3162222222
+    },
+    {
+      "date": "2010-10-15",
+      "mean_sales": 958877.1877777779
+    },
+    {
+      "date": "2010-10-22",
+      "mean_sales": 957037.1004444443
+    },
+    {
+      "date": "2010-10-29",
+      "mean_sales": 968951.7988888889
+    },
+    {
+      "date": "2010-11-05",
+      "mean_sales": 1017377.3753333334
+    },
+    {
+      "date": "2010-11-12",
+      "mean_sales": 1024995.5739999999
+    },
+    {
+      "date": "2010-11-19",
+      "mean_sales": 1002790.7595555555
+    },
+    {
+      "date": "2010-11-26",
+      "mean_sales": 1462688.960888889
+    },
+    {
+      "date": "2010-12-03",
+      "mean_sales": 1109089.5084444445
+    },
+    {
+      "date": "2010-12-10",
+      "mean_sales": 1237039.342
+    },
+    {
+      "date": "2010-12-17",
+      "mean_sales": 1373795.5522222223
+    },
+    {
+      "date": "2010-12-24",
+      "mean_sales": 1798475.9022222222
+    },
+    {
+      "date": "2010-12-31",
+      "mean_sales": 898500.4222222222
+    },
+    {
+      "date": "2011-01-07",
+      "mean_sales": 950573.0615555554
+    },
+    {
+      "date": "2011-01-14",
+      "mean_sales": 903859.512
+    },
+    {
+      "date": "2011-01-21",
+      "mean_sales": 903436.6228888889
+    },
+    {
+      "date": "2011-01-28",
+      "mean_sales": 879996.7331111112
+    },
+    {
+      "date": "2011-02-04",
+      "mean_sales": 1025624.6915555554
+    },
+    {
+      "date": "2011-02-11",
+      "mean_sales": 1051915.3953333334
+    },
+    {
+      "date": "2011-02-18",
+      "mean_sales": 1082581.4248888888
+    },
+    {
+      "date": "2011-02-25",
+      "mean_sales": 980574.663111111
+    },
+    {
+      "date": "2011-03-04",
+      "mean_sales": 1044013.4164444444
+    },
+    {
+      "date": "2011-03-11",
+      "mean_sales": 991718.2088888888
+    },
+    {
+      "date": "2011-03-18",
+      "mean_sales": 997162.7993333333
+    },
+    {
+      "date": "2011-03-25",
+      "mean_sales": 952804.4262222222
+    },
+    {
+      "date": "2011-04-01",
+      "mean_sales": 965755.3597777777
+    },
+    {
+      "date": "2011-04-08",
+      "mean_sales": 1019721.4844444444
+    },
+    {
+      "date": "2011-04-15",
+      "mean_sales": 999407.292
+    },
+    {
+      "date": "2011-04-22",
+      "mean_sales": 1081704.2680000002
+    },
+    {
+      "date": "2011-04-29",
+      "mean_sales": 967334.0617777779
+    },
+    {
+      "date": "2011-05-06",
+      "mean_sales": 1041376.8508888888
+    },
+    {
+      "date": "2011-05-13",
+      "mean_sales": 1009914.3293333333
+    },
+    {
+      "date": "2011-05-20",
+      "mean_sales": 978813.2891111111
+    },
+    {
+      "date": "2011-05-27",
+      "mean_sales": 1006521.2675555556
+    },
+    {
+      "date": "2011-06-03",
+      "mean_sales": 1083822.092888889
+    },
+    {
+      "date": "2011-06-10",
+      "mean_sales": 1059327.4368888887
+    },
+    {
+      "date": "2011-06-17",
+      "mean_sales": 1054390.2615555557
+    },
+    {
+      "date": "2011-06-24",
+      "mean_sales": 1019646.5462222222
+    },
+    {
+      "date": "2011-07-01",
+      "mean_sales": 1057300.4333333333
+    },
+    {
+      "date": "2011-07-08",
+      "mean_sales": 1063539.195111111
+    },
+    {
+      "date": "2011-07-15",
+      "mean_sales": 1011465.1093333333
+    },
+    {
+      "date": "2011-07-22",
+      "mean_sales": 1006098.0308888889
+    },
+    {
+      "date": "2011-07-29",
+      "mean_sales": 970739.4284444444
+    },
+    {
+      "date": "2011-08-05",
+      "mean_sales": 1067010.377111111
+    },
+    {
+      "date": "2011-08-12",
+      "mean_sales": 1027768.2046666667
+    },
+    {
+      "date": "2011-08-19",
+      "mean_sales": 1042607.7248888889
+    },
+    {
+      "date": "2011-08-26",
+      "mean_sales": 1053709.9655555557
+    },
+    {
+      "date": "2011-09-02",
+      "mean_sales": 1008369.4060000001
+    },
+    {
+      "date": "2011-09-09",
+      "mean_sales": 1039182.834
+    },
+    {
+      "date": "2011-09-16",
+      "mean_sales": 973199.1128888888
+    },
+    {
+      "date": "2011-09-23",
+      "mean_sales": 949291.0384444444
+    },
+    {
+      "date": "2011-09-30",
+      "mean_sales": 937685.1291111112
+    },
+    {
+      "date": "2011-10-07",
+      "mean_sales": 1049148.6302222223
+    },
+    {
+      "date": "2011-10-14",
+      "mean_sales": 986107.1177777777
+    },
+    {
+      "date": "2011-10-21",
+      "mean_sales": 1018198.9653333332
+    },
+    {
+      "date": "2011-10-28",
+      "mean_sales": 1019018.2455555554
+    },
+    {
+      "date": "2011-11-04",
+      "mean_sales": 1081234.3177777778
+    },
+    {
+      "date": "2011-11-11",
+      "mean_sales": 1077204.9944444445
+    },
+    {
+      "date": "2011-11-18",
+      "mean_sales": 1031977.3457777778
+    },
+    {
+      "date": "2011-11-25",
+      "mean_sales": 1479857.8946666666
+    },
+    {
+      "date": "2011-12-02",
+      "mean_sales": 1097567.922
+    },
+    {
+      "date": "2011-12-09",
+      "mean_sales": 1234692.171111111
+    },
+    {
+      "date": "2011-12-16",
+      "mean_sales": 1335237.6875555555
+    },
+    {
+      "date": "2011-12-23",
+      "mean_sales": 1711072.029111111
+    },
+    {
+      "date": "2011-12-30",
+      "mean_sales": 1023165.8008888889
+    },
+    {
+      "date": "2012-01-06",
+      "mean_sales": 999009.3766666667
+    },
+    {
+      "date": "2012-01-13",
+      "mean_sales": 933846.1884444443
+    },
+    {
+      "date": "2012-01-20",
+      "mean_sales": 935133.2568888889
+    },
+    {
+      "date": "2012-01-27",
+      "mean_sales": 885221.6593333334
+    },
+    {
+      "date": "2012-02-03",
+      "mean_sales": 1024124.6242222222
+    },
+    {
+      "date": "2012-02-10",
+      "mean_sales": 1111320.176
+    },
+    {
+      "date": "2012-02-17",
+      "mean_sales": 1115490.1546666666
+    },
+    {
+      "date": "2012-02-24",
+      "mean_sales": 1017144.5904444444
+    },
+    {
+      "date": "2012-03-02",
+      "mean_sales": 1041356.3326666666
+    },
+    {
+      "date": "2012-03-09",
+      "mean_sales": 1055121.2024444444
+    },
+    {
+      "date": "2012-03-16",
+      "mean_sales": 1042255.6653333333
+    },
+    {
+      "date": "2012-03-23",
+      "mean_sales": 999862.098888889
+    },
+    {
+      "date": "2012-03-30",
+      "mean_sales": 1006063.6004444446
+    },
+    {
+      "date": "2012-04-06",
+      "mean_sales": 1188940.3526666665
+    },
+    {
+      "date": "2012-04-13",
+      "mean_sales": 1036205.809111111
+    },
+    {
+      "date": "2012-04-20",
+      "mean_sales": 1001611.772888889
+    },
+    {
+      "date": "2012-04-27",
+      "mean_sales": 971484.4197777777
+    },
+    {
+      "date": "2012-05-04",
+      "mean_sales": 1047204.3984444444
+    },
+    {
+      "date": "2012-05-11",
+      "mean_sales": 1042797.3108888889
+    },
+    {
+      "date": "2012-05-18",
+      "mean_sales": 1040531.9826666666
+    },
+    {
+      "date": "2012-05-25",
+      "mean_sales": 1064276.9624444444
+    },
+    {
+      "date": "2012-06-01",
+      "mean_sales": 1072925.5493333333
+    },
+    {
+      "date": "2012-06-08",
+      "mean_sales": 1103359.372888889
+    },
+    {
+      "date": "2012-06-15",
+      "mean_sales": 1075824.6822222222
+    },
+    {
+      "date": "2012-06-22",
+      "mean_sales": 1059295.2215555555
+    },
+    {
+      "date": "2012-06-29",
+      "mean_sales": 1035491.3804444444
+    },
+    {
+      "date": "2012-07-06",
+      "mean_sales": 1138956.041777778
+    },
+    {
+      "date": "2012-07-13",
+      "mean_sales": 1024438.4911111111
+    },
+    {
+      "date": "2012-07-20",
+      "mean_sales": 1023545.41
+    },
+    {
+      "date": "2012-07-27",
+      "mean_sales": 979936.7771111111
+    },
+    {
+      "date": "2012-08-03",
+      "mean_sales": 1055242.2124444444
+    },
+    {
+      "date": "2012-08-10",
+      "mean_sales": 1053410.023111111
+    },
+    {
+      "date": "2012-08-17",
+      "mean_sales": 1052321.1566666665
+    },
+    {
+      "date": "2012-08-24",
+      "mean_sales": 1054384.9688888888
+    },
+    {
+      "date": "2012-08-31",
+      "mean_sales": 1047991.9873333334
+    },
+    {
+      "date": "2012-09-07",
+      "mean_sales": 1074001.318
+    },
+    {
+      "date": "2012-09-14",
+      "mean_sales": 982800.8588888888
+    },
+    {
+      "date": "2012-09-21",
+      "mean_sales": 985656.6024444444
+    },
+    {
+      "date": "2012-09-28",
+      "mean_sales": 971886.6533333333
+    },
+    {
+      "date": "2012-10-05",
+      "mean_sales": 1057036.4291111112
+    },
+    {
+      "date": "2012-10-12",
+      "mean_sales": 1025078.0944444444
+    },
+    {
+      "date": "2012-10-19",
+      "mean_sales": 1002720.2348888889
+    },
+    {
+      "date": "2012-10-26",
+      "mean_sales": 1012091.4731111111
+    }
+  ],
+  "stores": {
+    "1": {
+      "average_sales": 1551089.3907017543,
+      "percentile_33": 1466050.0369,
+      "percentile_66": 1562748.8698
+    },
+    "2": {
+      "average_sales": 1934587.7387719299,
+      "percentile_33": 1823571.285,
+      "percentile_66": 1938459.487
+    },
+    "3": {
+      "average_sales": 399011.731754386,
+      "percentile_33": 368618.5191,
+      "percentile_66": 403389.34520000004
+    },
+    "4": {
+      "average_sales": 2080467.373421053,
+      "percentile_33": 1934065.1282,
+      "percentile_66": 2090664.0166
+    },
+    "5": {
+      "average_sales": 315326.4675438596,
+      "percentile_33": 295465.2068,
+      "percentile_66": 314097.751
+    },
+    "6": {
+      "average_sales": 1567975.0420175437,
+      "percentile_33": 1483695.2142999999,
+      "percentile_66": 1579729.1003999999
+    },
+    "7": {
+      "average_sales": 567059.5777192982,
+      "percentile_33": 513793.02969999996,
+      "percentile_66": 582915.2074
+    },
+    "8": {
+      "average_sales": 909065.656754386,
+      "percentile_33": 859083.7626,
+      "percentile_66": 914695.181
+    },
+    "9": {
+      "average_sales": 541254.9057894737,
+      "percentile_33": 508635.06529999996,
+      "percentile_66": 547151.4062
+    },
+    "10": {
+      "average_sales": 1930187.9453508772,
+      "percentile_33": 1772815.9751,
+      "percentile_66": 1930762.4582
+    },
+    "11": {
+      "average_sales": 1360421.8985964912,
+      "percentile_33": 1283801.06,
+      "percentile_66": 1361427.8138
+    },
+    "12": {
+      "average_sales": 1014621.8990350876,
+      "percentile_33": 952580.8129,
+      "percentile_66": 1019658.8558
+    },
+    "13": {
+      "average_sales": 1993549.5976315788,
+      "percentile_33": 1880082.2219999998,
+      "percentile_66": 1980989.2253999999
+    },
+    "14": {
+      "average_sales": 2091324.8020175437,
+      "percentile_33": 1955407.4416,
+      "percentile_66": 2095596.444
+    },
+    "15": {
+      "average_sales": 631463.9082456141,
+      "percentile_33": 588087.6552,
+      "percentile_66": 634903.1418
+    },
+    "16": {
+      "average_sales": 518010.0164035087,
+      "percentile_33": 474625.1981,
+      "percentile_66": 539700.9708
+    },
+    "17": {
+      "average_sales": 876700.8581578948,
+      "percentile_33": 825672.9203,
+      "percentile_66": 879254.5394
+    },
+    "18": {
+      "average_sales": 1092869.147368421,
+      "percentile_33": 1020401.5257,
+      "percentile_66": 1107100.8764
+    },
+    "19": {
+      "average_sales": 1458699.1121052632,
+      "percentile_33": 1375517.4415,
+      "percentile_66": 1461145.906
+    },
+    "20": {
+      "average_sales": 2114973.2525438596,
+      "percentile_33": 1967147.7797,
+      "percentile_66": 2120575.3802
+    },
+    "21": {
+      "average_sales": 771370.6707894737,
+      "percentile_33": 727273.812,
+      "percentile_66": 769236.096
+    },
+    "22": {
+      "average_sales": 1033804.6194736842,
+      "percentile_33": 969205.5462,
+      "percentile_66": 1019670.9101999999
+    },
+    "23": {
+      "average_sales": 1382778.0646491228,
+      "percentile_33": 1266873.0635,
+      "percentile_66": 1407708.74
+    },
+    "24": {
+      "average_sales": 1355127.5447368422,
+      "percentile_33": 1273404.1694,
+      "percentile_66": 1375394.9286
+    },
+    "25": {
+      "average_sales": 707448.3790350878,
+      "percentile_33": 659118.4093,
+      "percentile_66": 705327.5312
+    },
+    "26": {
+      "average_sales": 996735.559385965,
+      "percentile_33": 945773.2698,
+      "percentile_66": 1015950.629
+    },
+    "27": {
+      "average_sales": 1790595.4904385963,
+      "percentile_33": 1675330.1096,
+      "percentile_66": 1840050.3852000001
+    },
+    "28": {
+      "average_sales": 1343943.96877193,
+      "percentile_33": 1221385.9984,
+      "percentile_66": 1402798.5115999999
+    },
+    "29": {
+      "average_sales": 542917.451754386,
+      "percentile_33": 502446.5395,
+      "percentile_66": 541692.4241999999
+    },
+    "30": {
+      "average_sales": 439325.21394736844,
+      "percentile_33": 431766.9527,
+      "percentile_66": 447480.6776
+    },
+    "31": {
+      "average_sales": 1399584.920087719,
+      "percentile_33": 1345462.6071,
+      "percentile_66": 1408954.9456
+    },
+    "32": {
+      "average_sales": 1161449.958508772,
+      "percentile_33": 1100966.3858999999,
+      "percentile_66": 1152822.4261999999
+    },
+    "33": {
+      "average_sales": 257790.73385964913,
+      "percentile_33": 243068.1978,
+      "percentile_66": 266817.0462
+    },
+    "34": {
+      "average_sales": 966343.467105263,
+      "percentile_33": 923475.185,
+      "percentile_66": 959429.5786
+    },
+    "35": {
+      "average_sales": 936720.1895614034,
+      "percentile_33": 815604.7531,
+      "percentile_66": 952736.063
+    },
+    "36": {
+      "average_sales": 391423.97973684204,
+      "percentile_33": 359513.4441,
+      "percentile_66": 422137.6004
+    },
+    "37": {
+      "average_sales": 518073.07754385966,
+      "percentile_33": 510394.941,
+      "percentile_66": 525592.6534000001
+    },
+    "38": {
+      "average_sales": 374329.7927192982,
+      "percentile_33": 351652.9046,
+      "percentile_66": 385215.958
+    },
+    "39": {
+      "average_sales": 1421625.7162280702,
+      "percentile_33": 1321670.7464,
+      "percentile_66": 1429626.29
+    },
+    "40": {
+      "average_sales": 960617.2880701754,
+      "percentile_33": 907154.8056,
+      "percentile_66": 972811.3336
+    },
+    "41": {
+      "average_sales": 1242069.6202631576,
+      "percentile_33": 1172305.2071,
+      "percentile_66": 1246283.9932
+    },
+    "42": {
+      "average_sales": 553432.9863157894,
+      "percentile_33": 524588.4018999999,
+      "percentile_66": 579525.6124
+    },
+    "43": {
+      "average_sales": 636675.3314035089,
+      "percentile_33": 618131.4388,
+      "percentile_66": 656069.3952
+    },
+    "44": {
+      "average_sales": 294170.45254385966,
+      "percentile_33": 284372.86980000004,
+      "percentile_66": 300212.4336
+    },
+    "45": {
+      "average_sales": 792775.9495614035,
+      "percentile_33": 734745.9291,
+      "percentile_66": 789386.8226
+    }
+  },
+  "feature_ranges": {
+    "Temperature": {
+      "min": -2.06,
+      "max": 100.14
+    },
+    "Fuel_Price": {
+      "min": 2.472,
+      "max": 4.468
+    },
+    "CPI": {
+      "min": 126.064,
+      "max": 227.2328068
+    },
+    "Unemployment": {
+      "min": 3.879,
+      "max": 14.313
+    },
+    "Date": {
+      "min": "2010-02-05",
+      "max": "2012-10-26"
+    }
+  },
+  "latest_by_store": {
+    "1": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 69.16,
+      "fuel_price": 3.506,
+      "cpi": 223.4442513,
+      "unemployment": 6.573
+    },
+    "2": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 69.79,
+      "fuel_price": 3.506,
+      "cpi": 223.0783366,
+      "unemployment": 6.17
+    },
+    "3": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 74.66,
+      "fuel_price": 3.506,
+      "cpi": 226.9873637,
+      "unemployment": 6.034
+    },
+    "4": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 63.64,
+      "fuel_price": 3.514,
+      "cpi": 131.1930968,
+      "unemployment": 3.879
+    },
+    "5": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 71.7,
+      "fuel_price": 3.506,
+      "cpi": 224.0378139,
+      "unemployment": 5.422
+    },
+    "6": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 72.34,
+      "fuel_price": 3.506,
+      "cpi": 225.0686254,
+      "unemployment": 5.329
+    },
+    "7": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 42.53,
+      "fuel_price": 3.686,
+      "cpi": 199.2195317,
+      "unemployment": 7.557
+    },
+    "8": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 64.74,
+      "fuel_price": 3.506,
+      "cpi": 227.0369359,
+      "unemployment": 5.124
+    },
+    "9": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 69.52,
+      "fuel_price": 3.506,
+      "cpi": 227.2328068,
+      "unemployment": 4.954
+    },
+    "10": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 70.5,
+      "fuel_price": 4.301,
+      "cpi": 131.1930968,
+      "unemployment": 6.943
+    },
+    "11": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 74.26,
+      "fuel_price": 3.506,
+      "cpi": 226.9873637,
+      "unemployment": 6.034
+    },
+    "12": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 65.95,
+      "fuel_price": 4.301,
+      "cpi": 131.1930968,
+      "unemployment": 10.199
+    },
+    "13": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 46.97,
+      "fuel_price": 3.755,
+      "cpi": 131.1930968,
+      "unemployment": 5.621
+    },
+    "14": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 58.85,
+      "fuel_price": 3.882,
+      "cpi": 192.3088989,
+      "unemployment": 8.667
+    },
+    "15": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 55.75,
+      "fuel_price": 4.071,
+      "cpi": 138.7281613,
+      "unemployment": 7.992
+    },
+    "16": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 40.99,
+      "fuel_price": 3.686,
+      "cpi": 199.2195317,
+      "unemployment": 5.847
+    },
+    "17": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 39.94,
+      "fuel_price": 3.755,
+      "cpi": 131.1930968,
+      "unemployment": 5.527
+    },
+    "18": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 56.09,
+      "fuel_price": 3.917,
+      "cpi": 138.7281613,
+      "unemployment": 8.243
+    },
+    "19": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 56.49,
+      "fuel_price": 4.071,
+      "cpi": 138.7281613,
+      "unemployment": 7.992
+    },
+    "20": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 60.04,
+      "fuel_price": 3.882,
+      "cpi": 216.1515902,
+      "unemployment": 7.293
+    },
+    "21": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 70.5,
+      "fuel_price": 3.506,
+      "cpi": 223.0783366,
+      "unemployment": 6.17
+    },
+    "22": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 57.58,
+      "fuel_price": 3.917,
+      "cpi": 142.7624113,
+      "unemployment": 7.543
+    },
+    "23": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 50.56,
+      "fuel_price": 3.917,
+      "cpi": 138.7281613,
+      "unemployment": 4.145
+    },
+    "24": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 55.16,
+      "fuel_price": 4.071,
+      "cpi": 138.7281613,
+      "unemployment": 8.693
+    },
+    "25": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 56.69,
+      "fuel_price": 3.882,
+      "cpi": 216.1515902,
+      "unemployment": 7.293
+    },
+    "26": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 46.95,
+      "fuel_price": 3.917,
+      "cpi": 138.7281613,
+      "unemployment": 7.138
+    },
+    "27": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 58.99,
+      "fuel_price": 4.071,
+      "cpi": 142.7624113,
+      "unemployment": 8.0
+    },
+    "28": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 65.95,
+      "fuel_price": 4.301,
+      "cpi": 131.1930968,
+      "unemployment": 10.199
+    },
+    "29": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 57.58,
+      "fuel_price": 3.917,
+      "cpi": 138.7281613,
+      "unemployment": 9.151
+    },
+    "30": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 70.5,
+      "fuel_price": 3.506,
+      "cpi": 223.0783366,
+      "unemployment": 6.17
+    },
+    "31": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 70.5,
+      "fuel_price": 3.506,
+      "cpi": 223.0783366,
+      "unemployment": 6.17
+    },
+    "32": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 47.22,
+      "fuel_price": 3.686,
+      "cpi": 199.2195317,
+      "unemployment": 7.557
+    },
+    "33": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 73.7,
+      "fuel_price": 4.301,
+      "cpi": 131.1930968,
+      "unemployment": 6.895
+    },
+    "34": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 57.95,
+      "fuel_price": 3.514,
+      "cpi": 131.1930968,
+      "unemployment": 8.839
+    },
+    "35": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 58.99,
+      "fuel_price": 3.882,
+      "cpi": 142.7624113,
+      "unemployment": 8.665
+    },
+    "36": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 74.39,
+      "fuel_price": 3.494,
+      "cpi": 222.1136566,
+      "unemployment": 6.228
+    },
+    "37": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 74.39,
+      "fuel_price": 3.506,
+      "cpi": 222.1136566,
+      "unemployment": 6.228
+    },
+    "38": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 65.95,
+      "fuel_price": 4.301,
+      "cpi": 131.1930968,
+      "unemployment": 10.199
+    },
+    "39": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 72.9,
+      "fuel_price": 3.506,
+      "cpi": 222.1136566,
+      "unemployment": 6.228
+    },
+    "40": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 49.65,
+      "fuel_price": 3.917,
+      "cpi": 138.7281613,
+      "unemployment": 4.145
+    },
+    "41": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 41.8,
+      "fuel_price": 3.686,
+      "cpi": 199.2195317,
+      "unemployment": 6.195
+    },
+    "42": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 70.5,
+      "fuel_price": 4.301,
+      "cpi": 131.1930968,
+      "unemployment": 6.943
+    },
+    "43": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 69.17,
+      "fuel_price": 3.506,
+      "cpi": 214.7415392,
+      "unemployment": 8.839
+    },
+    "44": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 46.97,
+      "fuel_price": 3.755,
+      "cpi": 131.1930968,
+      "unemployment": 5.217
+    },
+    "45": {
+      "week_date": "2012-10-26",
+      "holiday_flag": false,
+      "temperature": 58.85,
+      "fuel_price": 3.882,
+      "cpi": 192.3088989,
+      "unemployment": 8.667
+    }
+  }
+}

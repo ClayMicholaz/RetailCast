@@ -1,0 +1,1 @@
+"""Aplikasi web RetailCast."""

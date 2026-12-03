@@ -1,0 +1,175 @@
+/* Pastikan anak grid tabel panjang tetap berada di dalam kolom mobile. */
+.panel,
+.model-grid,
+.model-details-grid,
+.dataset-bento,
+.history-charts {
+  min-width: 0;
+}
+
+.chosen-metrics > div {
+  min-width: 0;
+}
+
+.mono-small {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.fallback-chart {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.nav-links {
+  position: relative;
+}
+
+.nav-link.is-active::after {
+  display: none;
+}
+
+.nav-indicator {
+  position: absolute;
+  left: 0;
+  bottom: 6px;
+  width: 0;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, var(--cyan), var(--blue));
+  box-shadow: 0 0 8px #5ce3dc88;
+}
+
+@media (max-width: 760px) {
+  .nav-indicator { display: none; }
+}
+
+/* Tingkatkan keterbacaan teks kecil di seluruh halaman. */
+body {
+  font-size: 16px;
+}
+
+:where(
+  .footer-inner p,
+  .footer-meta,
+  .hero-footnote,
+  .stat-label,
+  .benefit-card p,
+  .source-panel > a,
+  .field-list code,
+  .field-list span,
+  .field-list b,
+  .distribution-stats span,
+  .holiday-note p,
+  .model-table th,
+  .model-table td,
+  .table-caption,
+  .chosen-panel > p,
+  .chosen-metrics small,
+  .chosen-metrics .mono-small,
+  .chart-explainer,
+  .importance-meta b,
+  .metric-note h4,
+  .metric-note p,
+  .training-foot small,
+  .hyperparameter-box span,
+  .hyperparameter-box code,
+  .limitations b,
+  .limitations p,
+  .step-counter,
+  .autofill-button b,
+  .autofill-button small,
+  .field-wrap > span,
+  .field-hint,
+  .toggle-copy b,
+  .toggle-copy small,
+  .input-unit,
+  .range-title > label,
+  .number-with-unit,
+  .number-with-unit input,
+  .range-labels,
+  .input-suffix b,
+  .form-message,
+  .form-disclaimer,
+  .result-placeholder p,
+  .placeholder-bottom,
+  .result-store,
+  .result-value-label,
+  .interval-row span,
+  .interval-row b,
+  .demand-card > div:nth-child(2) .panel-kicker,
+  .demand-card > div:nth-child(2) > small,
+  .average-label span,
+  .average-label b,
+  .average-values,
+  .average-values b,
+  .result-warnings,
+  .result-saved,
+  .result-model,
+  .predict-note p,
+  .history-stat-card .stat-label,
+  .history-stat-card > small,
+  .mini-distribution span,
+  .total-pill,
+  .export-link,
+  .search-box input,
+  .filter-select span,
+  .filter-select select,
+  .filter-submit,
+  .history-table th,
+  .history-table td,
+  .record-id,
+  .history-table td:first-child small,
+  .store-chip,
+  .holiday-pill,
+  .money-cell,
+  .range-cell,
+  .demand-badge,
+  .table-pagination,
+  .page-number,
+  .empty-state p,
+  .empty-state .button,
+  .confirm-modal p,
+  .modal-actions .button,
+  .team-heading > p,
+  .team-heading code,
+  .team-role,
+  .team-index,
+  .team-nim,
+  .team-tasks,
+  .team-links,
+  .course-details > div,
+  .course-stamp,
+  .toast
+) {
+  font-size: 12px !important;
+}
+
+:where(
+  .eyebrow,
+  .panel-kicker,
+  .panel-chip,
+  .panel-foot,
+  .source-stat-grid small,
+  .pipeline-step > span,
+  .pipeline-step small,
+  .selected-pill,
+  .metric-tag,
+  .nav-cta,
+  .hero-chart-label,
+  .floating-stat small,
+  .floating-stat span,
+  .stat-index,
+  .card-number,
+  .live-badge,
+  .demand-rank
+) {
+  font-size: 11px !important;
+}
